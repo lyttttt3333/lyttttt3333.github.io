@@ -1,0 +1,129 @@
+:root {
+  color-scheme: light dark;
+  --page: #fcfdfb;
+  --ink: #182a26;
+  --text: #33433f;
+  --muted: #596d67;
+  --rule: #d7e1db;
+  --accent: #116757;
+  --soft: #eff6f2;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111a17;
+    --ink: #edf5f1;
+    --text: #cfdcd6;
+    --muted: #a0b5ad;
+    --rule: #33443e;
+    --accent: #88d6be;
+    --soft: #192d27;
+  }
+}
+* {box-sizing: border-box}
+html {scroll-padding-top: 2rem}
+@media (prefers-reduced-motion: no-preference) {
+  html {scroll-behavior: smooth}
+}
+body {margin: 0; font: 1rem/1.58 var(--sans); color: var(--text); background: var(--page)}
+h1, h2, h3, p, ul {margin: 0}
+h1, h2, h3, strong, b {color: var(--ink)}
+h1, h2 {font-family: var(--serif); line-height: 1.22; letter-spacing: -.025em}
+h1 {font-size: 2.45rem}
+h2 {font-size: 1.7rem; display: flex; align-items: center; gap: 1.1rem; margin-bottom: 1.35rem}
+h2::after {content: ""; flex: 1; height: 1px; background: var(--rule)}
+h3 {font-size: 1.13rem; line-height: 1.38; letter-spacing: -.014em}
+strong, b, h3 {font-weight: 600}
+ul {padding: 0; list-style: none}
+a {color: var(--accent); text-decoration: none; text-underline-offset: .2em}
+a:hover {color: var(--accent); text-decoration: underline}
+a:focus-visible, summary:focus-visible {outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px}
+sup {font-size: .73em; line-height: 0}
+.wrap {
+  max-width: 71rem; margin: auto; padding: 3.75rem 2rem 3rem;
+  display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem);
+}
+main {min-width: 0}
+main > * + * {margin-top: 2.8rem}
+header {position: sticky; top: 3.75rem; align-self: start; font-size: .94rem}
+.zh {font-size: 1.05rem; letter-spacing: .08em; color: var(--muted); margin-top: .2rem}
+.roles {display: grid; gap: .85rem; margin: 1.55rem 0; color: var(--muted); line-height: 1.45}
+.roles b {display: block}
+.email {font-size: .9rem; display: inline-flex; align-items: center; gap: .48rem; user-select: all}
+.links {display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem 1.08rem; font-weight: 500; font-size: .91rem}
+.contacts {margin-top: .48rem}
+.short {display: none}
+nav {display: grid; gap: .23rem; margin-top: 1.85rem; padding-top: 1.2rem; border-top: 1px solid var(--rule)}
+nav a {display: flex; align-items: center; gap: .7rem; padding: .18rem 0; color: var(--muted)}
+nav a::before {content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: var(--rule)}
+nav a[aria-current], nav a:hover {color: var(--accent); text-decoration: none}
+nav a[aria-current] {font-weight: 600}
+nav a[aria-current]::before, nav a:hover::before {background: currentColor}
+.bio {font-size: 1.06rem; line-height: 1.66; text-wrap: pretty}
+.bio p + p {margin-top: .65rem}
+.topics {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem}
+.topics article {display: flex; flex-direction: column}
+.topics img {display: block; width: 100%; height: auto; border-radius: .55rem; margin-bottom: .95rem; background: var(--soft)}
+.topics h3 {font-size: 1.18rem}
+.topics p, .benchmark p {margin: .45rem 0 .65rem; font-size: .98rem; text-wrap: pretty}
+.topics .links {margin-top: auto}
+.benchmark {display: grid; grid-template-columns: 12rem 1fr; gap: 1.6rem}
+.benchmark + .benchmark, .papers article + article {border-top: 1px solid var(--rule); padding-top: 1.18rem; margin-top: 1.18rem}
+.benchmark p {margin-top: 0; margin-bottom: .48rem}
+.role {margin-top: .28rem; font-size: .9rem; color: var(--muted)}
+.benchmark h3 span {display: block; font-size: .94rem; font-weight: 400; color: var(--text); letter-spacing: normal}
+.papers h3 {font-size: 1.06rem; line-height: 1.44; text-wrap: pretty}
+.papers h3 a {color: inherit}
+.papers h3 a:hover {color: var(--accent)}
+.authors, .legend {font-size: .92rem; color: var(--muted); line-height: 1.56; margin: .38rem 0 .45rem}
+.authors b {white-space: nowrap}
+.venue {font-size: .86rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums}
+.legend {font-size: .86rem; margin-top: 1.35rem}
+.timeline li {display: grid; grid-template-columns: 1fr auto; gap: .12rem 1rem; align-items: baseline}
+.timeline li + li {margin-top: 1.05rem}
+.timeline small {font-size: .93rem; grid-column: 1 / -1; color: var(--muted)}
+.timeline + h3 {margin: 1.5rem 0 .85rem}
+.when, .news time {font-size: .86rem; font-variant-numeric: tabular-nums; color: var(--muted)}
+.news {display: grid; gap: .58rem; font-size: .95rem}
+.news li {display: grid; grid-template-columns: 5rem 1fr; align-items: baseline; gap: .9rem}
+footer {display: flex; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 1rem; font-size: .86rem; color: var(--muted)}
+
+@media (max-height: 670px) {
+  header {position: static}
+}
+@media (max-width: 61rem) {
+  .wrap {grid-template-columns: 1fr; max-width: 51rem; padding-block: 2.25rem; gap: 1.6rem}
+  header {position: static}
+  .name {display: flex; align-items: baseline; gap: .9rem}
+  .roles {display: none}
+  .contact {display: flex; align-items: baseline; column-gap: 1.3rem; flex-wrap: wrap; margin-top: .35rem}
+  nav {display: flex; flex-wrap: wrap; gap: .16rem 1.1rem; margin-top: 1.1rem; padding-top: .85rem}
+  nav a {font-size: .9rem}
+  nav a::before {display: none}
+  nav a[aria-current] {font-weight: 500}
+  nav a:nth-child(n+4) {display: none}
+}
+@media (max-width: 44rem) {
+  html {scroll-padding-top: 1.25rem}
+  .wrap {padding: 1.65rem clamp(1rem, 5vw, 1.25rem); gap: 1.1rem}
+  h1 {font-size: 2.1rem}
+  h2 {font-size: clamp(1.22rem, 6vw, 1.45rem); margin-bottom: 1.05rem}
+  .bio {font-size: 1rem; line-height: 1.57}
+  main > * + * {margin-top: 2.1rem}
+  .topics {grid-template-columns: 1fr; gap: 1.6rem}
+  .topics img {max-height: 9.2rem; object-fit: contain}
+  .benchmark {grid-template-columns: 1fr; gap: .5rem}
+  .benchmark h3 span {display: inline; font-size: inherit}
+  .role {margin-top: .1rem}
+  .timeline li {grid-template-columns: 1fr}
+  .news li {gap: .4rem}
+  .links a {padding-block: .12rem}
+  .links {gap: .15rem .95rem}
+  nav {gap: .25rem 1.05rem; padding-top: .65rem}
+  .contact {margin-top: .55rem}
+  .contacts {margin-top: .28rem}
+  nav a {font-size: .88rem}
+  .long, h2::after {display: none}
+  .short {display: inline}
+}
