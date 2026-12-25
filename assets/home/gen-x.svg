@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 138" fill="none">
+  <title>Gen-X pretraining</title>
+  <desc>Model architecture, training data mixture and distributed training infrastructure.</desc>
+  <style>
+    :root{color:#216d60;--paper:#eff6f2;--tile:#fcfefc;--pale:#c8e5d9;--muted:#94b5aa;--label:#3a6057;--anchor:#9d5728;--sand:#f9dfbf}
+    @media(prefers-color-scheme:dark){
+      :root{color:#88d6be;--paper:#192d27;--tile:#203b32;--pale:#275646;--muted:#568073;--label:#bedad1;--anchor:#f2b678;--sand:#593f29}
+    }
+    text{font:500 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--label);text-anchor:middle}
+  </style>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".75" fill="currentColor" opacity=".12"/>
+    </pattern>
+    <path id="layer" d="M-33 0 0-15 33 0 0 15Z"/>
+    <g id="node">
+      <rect width="22" height="16" rx="3.5" fill="var(--pale)"/>
+      <path d="M6 5v6m5-6v6m5-6v6"/>
+    </g>
+  </defs>
+  <rect width="360" height="138" fill="var(--paper)"/>
+  <rect width="360" height="138" fill="url(#dots)"/>
+  <g stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(63 57)">
+      <use href="#layer" y="17" fill="currentColor"/>
+      <use href="#layer" fill="var(--pale)"/>
+      <use href="#layer" y="-17" fill="var(--tile)"/>
+      <path d="m-16.5-24.5 33 15m0-15-33 15" stroke="var(--muted)" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180 57)">
+      <path d="M-35-26C-9-26-13 0 12 0M-35 26C-9 26-13 0 12 0" stroke-width="2"/>
+      <path d="M-35 0H12" stroke="var(--anchor)" stroke-width="2"/>
+      <circle cx="-35" cy="-26" r="5" fill="var(--tile)"/>
+      <circle cx="-35" cy="0" r="5" fill="var(--sand)" stroke="var(--anchor)"/>
+      <circle cx="-35" cy="26" r="5" fill="var(--pale)"/>
+      <rect x="9" y="-21" width="25" height="42" rx="4" fill="var(--tile)"/>
+      <path d="M16-13h11M16 0h11M16 13h11" stroke-width="3.6"/>
+      <path d="M16-6.5h11M16 6.5h11" stroke="var(--anchor)" stroke-width="3.6"/>
+    </g>
+    <g transform="translate(297 57)">
+      <path d="M-24-17V17M24-17V17M-24 0H24"/>
+      <use href="#node" x="-35" y="-31"/>
+      <use href="#node" x="13" y="-31"/>
+      <use href="#node" x="-35" y="15"/>
+      <use href="#node" x="13" y="15"/>
+      <rect x="-9" y="-6" width="18" height="12" rx="3" fill="currentColor"/>
+    </g>
+  </g>
+  <text x="63" y="123">Architecture</text>
+  <text x="180" y="123">Data mix</text>
+  <text x="297" y="123">Infrastructure</text>
+</svg>

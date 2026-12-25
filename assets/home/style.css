@@ -67,7 +67,10 @@ nav a[aria-current]::before, nav a:hover::before {background: currentColor}
 .topics img {display: block; width: 100%; height: auto; border-radius: .55rem; margin-bottom: .95rem; background: var(--soft)}
 .topics h3 {font-size: 1.18rem}
 .topics p, .benchmark p {margin: .45rem 0 .65rem; font-size: .98rem; text-wrap: pretty}
+.topics b {white-space: nowrap}
 .topics .links {margin-top: auto}
+#gen-x {grid-column: 1 / -1; display: grid; grid-template-columns: inherit; gap: inherit; align-items: center}
+#gen-x img, #gen-x p {margin-bottom: 0}
 .benchmark {display: grid; grid-template-columns: 12rem 1fr; gap: 1.6rem}
 .benchmark + .benchmark, .papers article + article {border-top: 1px solid var(--rule); padding-top: 1.18rem; margin-top: 1.18rem}
 .benchmark p {margin-top: 0; margin-bottom: .48rem}
@@ -112,6 +115,7 @@ footer {display: flex; justify-content: space-between; border-top: 1px solid var
   .bio {font-size: 1rem; line-height: 1.57}
   main > * + * {margin-top: 2.1rem}
   .topics {grid-template-columns: 1fr; gap: 1.6rem}
+  #gen-x {gap: .95rem}
   .topics img {max-height: 9.2rem; object-fit: contain}
   .benchmark {grid-template-columns: 1fr; gap: .5rem}
   .benchmark h3 span {display: inline; font-size: inherit}

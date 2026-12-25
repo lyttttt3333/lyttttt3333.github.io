@@ -50,10 +50,17 @@
     <section id="pretraining">
       <h2 id="training">Multimodal Pretraining</h2>
       <div class="topics">
+        <article id="gen-x">
+          <img src="assets/home/gen-x.svg" width="360" height="138" alt="Gen-X model architecture, data mix and distributed training infrastructure.">
+          <div>
+            <h3>Gen-X Pretraining</h3>
+            <p>For <b>Gen-X</b>, a <b>200B-parameter</b> multimodal model, I helped design the architecture, tune the data mix, and build the infrastructure for pretraining on roughly <b>1,000 accelerators</b>.</p>
+          </div>
+        </article>
         <article>
           <img src="assets/home/routing.svg" width="360" height="138" alt="Example of a router sending one token to two of four experts and combining their outputs.">
           <h3>Mixture of Experts (MoE)</h3>
-          <p>At <b>Tencent Hunyuan</b>, I worked on MoE pretraining for video generation. A router selects just a few experts for each token. This lets us scale model capacity while keeping computation per token low.</p>
+          <p>At <b>Tencent Hunyuan</b>, I worked on MoE pretraining for video generation across roughly <b>1,000 accelerators</b>. I also contributed to HunyuanVideo 1.5, an <b>8.3B-parameter</b> video diffusion transformer.</p>
           <div class="links">
             <a href="https://arxiv.org/abs/2511.18870">HunyuanVideo 1.5 Technical Report <span aria-hidden="true">↗</span></a>
           </div>
@@ -104,26 +111,6 @@
 
     <section class="papers" id="papers">
       <h2 id="agents">Research Papers</h2>
-      <article id="sol-h3">
-        <h3><a href="https://arxiv.org/abs/2609.35110">Sol-H3: Recursive Self-Improvement for MiniMax-H3 Inference Acceleration on Sol-Engine across Cloud and Edge</a></h3>
-        <p class="authors"><b>Yitong Li</b>, Jincheng Yu, Junsong Chen, Haopeng Li, Shuchen Xue, Haozhe Liu, Ping Luo, Song Han, Enze Xie</p>
-        <div class="links">
-          <span class="venue">arXiv 2609.35110, 2026</span>
-          <a href="https://arxiv.org/abs/2609.35110">Paper</a>
-          <a href="https://nvlabs.github.io/Sana/Sol-Engine/Sol-H3/">Project</a>
-          <a href="https://github.com/NVlabs/Sana/tree/sol-engine/models/minimax_h3">Code</a>
-        </div>
-      </article>
-      <article>
-        <h3><a href="https://arxiv.org/abs/2609.37969">SoL-Refiner: Speed-of-Light One-Step Refinement for High-Resolution Video</a></h3>
-        <p class="authors">Haozhe Liu*, Tian Ye*, Shuchen Xue*, Sensen Gao*, <b>Yitong Li</b>, Junsong Chen, Haopeng Li, Jincheng Yu, Duomin Wang, Ruihua Zhang, Lei Zhu, Jia-Wang Bian, Song Han, Enze Xie</p>
-        <div class="links">
-          <span class="venue">arXiv 2609.37969, 2026</span>
-          <a href="https://arxiv.org/abs/2609.37969">Paper</a>
-          <a href="https://nvlabs.github.io/Sana/Sol-Refiner/">Project</a>
-          <a href="https://github.com/NVlabs/Sana/tree/sol-engine/models/sol-refiner">Code</a>
-        </div>
-      </article>
       <article id="sol-pi">
         <h3><a href="https://arxiv.org/abs/2609.20519">SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness</a></h3>
         <p class="authors">Haozhe Liu*, Tian Ye*, Sensen Gao<sup>†</sup>, Qihang Cao<sup>†</sup>, <b>Yitong Li<sup>†</sup></b>, Mingchen Zhuge, Duomin Wang, Ruihua Zhang, Ping Luo, Jiawang Bian, Lei Zhu, Ligeng Zhu, Enze Xie, Song Han</p>
@@ -163,6 +150,26 @@
           <a href="https://arxiv.org/abs/2604.06916">Paper</a>
           <a href="https://nvlabs.github.io/Sana/Sol-RL/">Sol-RL project</a>
           <a href="https://github.com/NVlabs/Sana">Code</a>
+        </div>
+      </article>
+      <article id="sol-h3">
+        <h3><a href="https://arxiv.org/abs/2609.35110">Sol-H3: Recursive Self-Improvement for MiniMax-H3 Inference Acceleration on Sol-Engine across Cloud and Edge</a></h3>
+        <p class="authors"><b>Yitong Li</b>, Jincheng Yu, Junsong Chen, Haopeng Li, Shuchen Xue, Haozhe Liu, Ping Luo, Song Han, Enze Xie</p>
+        <div class="links">
+          <span class="venue">arXiv 2609.35110, 2026</span>
+          <a href="https://arxiv.org/abs/2609.35110">Paper</a>
+          <a href="https://nvlabs.github.io/Sana/Sol-Engine/Sol-H3/">Project</a>
+          <a href="https://github.com/NVlabs/Sana/tree/sol-engine/models/minimax_h3">Code</a>
+        </div>
+      </article>
+      <article>
+        <h3><a href="https://arxiv.org/abs/2609.37969">SoL-Refiner: Speed-of-Light One-Step Refinement for High-Resolution Video</a></h3>
+        <p class="authors">Haozhe Liu*, Tian Ye*, Shuchen Xue*, Sensen Gao*, <b>Yitong Li</b>, Junsong Chen, Haopeng Li, Jincheng Yu, Duomin Wang, Ruihua Zhang, Lei Zhu, Jia-Wang Bian, Song Han, Enze Xie</p>
+        <div class="links">
+          <span class="venue">arXiv 2609.37969, 2026</span>
+          <a href="https://arxiv.org/abs/2609.37969">Paper</a>
+          <a href="https://nvlabs.github.io/Sana/Sol-Refiner/">Project</a>
+          <a href="https://github.com/NVlabs/Sana/tree/sol-engine/models/sol-refiner">Code</a>
         </div>
       </article>
       <article>
