@@ -112,7 +112,7 @@ footer {display: flex; justify-content: space-between; border-top: 1px solid var
   .news li {gap: .4rem}
   .links a {padding-block: .12rem}
   .links {gap: .15rem .95rem}
-  nav {gap: .25rem 1.05rem; padding-top: .65rem}
+  nav {gap: .25rem min(3vw, 1.05rem); padding-top: .65rem}
   .contact {margin-top: .55rem}
   .contacts {margin-top: .28rem}
   nav a {font-size: .88rem}
