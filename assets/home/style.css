@@ -6,7 +6,6 @@
   --muted: #596d67;
   --rule: #d7e1db;
   --accent: #116757;
-  --soft: #eff6f2;
   --serif: Georgia, "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
@@ -18,7 +17,6 @@
     --muted: #a0b5ad;
     --rule: #33443e;
     --accent: #88d6be;
-    --soft: #192d27;
   }
 }
 * {box-sizing: border-box}
@@ -62,18 +60,11 @@ nav a[aria-current] {font-weight: 600}
 nav a[aria-current]::before, nav a:hover::before {background: currentColor}
 .bio {font-size: 1.06rem; line-height: 1.66; text-wrap: pretty}
 .bio p + p {margin-top: .65rem}
-.topics {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem}
-.topics article {display: flex; flex-direction: column}
-.topics img {display: block; width: 100%; height: auto; border-radius: .55rem; margin-bottom: .95rem; background: var(--soft)}
-.topics h3 {font-size: 1.18rem}
-.topics p, .benchmark p {margin: .45rem 0 .65rem; font-size: .98rem; text-wrap: pretty}
-.topics b {white-space: nowrap}
-.topics .links {margin-top: auto}
-#gen-x {grid-column: 1 / -1; display: grid; grid-template-columns: inherit; gap: inherit; align-items: center}
-#gen-x img, #gen-x p {margin-bottom: 0}
+.pretraining-list {display: grid; gap: .75rem; font-size: .95rem}
+.pretraining-list li {display: grid; grid-template-columns: 8.75rem 1fr; column-gap: 1rem}
 .benchmark {display: grid; grid-template-columns: 12rem 1fr; gap: 1.6rem}
 .benchmark + .benchmark, .papers article + article {border-top: 1px solid var(--rule); padding-top: 1.18rem; margin-top: 1.18rem}
-.benchmark p {margin-top: 0; margin-bottom: .48rem}
+.benchmark p {margin-bottom: .48rem; font-size: .98rem; text-wrap: pretty}
 .role {margin-top: .28rem; font-size: .9rem; color: var(--muted)}
 .benchmark h3 span {display: block; font-size: .94rem; font-weight: 400; color: var(--text); letter-spacing: normal}
 .papers h3 {font-size: 1.06rem; line-height: 1.44; text-wrap: pretty}
@@ -114,9 +105,7 @@ footer {display: flex; justify-content: space-between; border-top: 1px solid var
   h2 {font-size: clamp(1.22rem, 6vw, 1.45rem); margin-bottom: 1.05rem}
   .bio {font-size: 1rem; line-height: 1.57}
   main > * + * {margin-top: 2.1rem}
-  .topics {grid-template-columns: 1fr; gap: 1.6rem}
-  #gen-x {gap: .95rem}
-  .topics img {max-height: 9.2rem; object-fit: contain}
+  .pretraining-list li {grid-template-columns: 1fr; gap: .1rem}
   .benchmark {grid-template-columns: 1fr; gap: .5rem}
   .benchmark h3 span {display: inline; font-size: inherit}
   .role {margin-top: .1rem}

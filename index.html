@@ -49,33 +49,20 @@
 
     <section id="pretraining">
       <h2 id="training">Multimodal Pretraining</h2>
-      <div class="topics">
-        <article id="gen-x">
-          <img src="assets/home/gen-x.svg" width="360" height="138" alt="Gen-X model architecture, data mix and distributed training infrastructure.">
-          <div>
-            <h3>Gen-X Pretraining</h3>
-            <p>For <b>Gen-X</b>, a <b>200B-parameter</b> multimodal model, I helped design the architecture, tune the data mix, and build the infrastructure for pretraining on roughly <b>1,000 accelerators</b>.</p>
-          </div>
-        </article>
-        <article>
-          <img src="assets/home/routing.svg" width="360" height="138" alt="Example of a router sending one token to two of four experts and combining their outputs.">
-          <h3>Mixture of Experts (MoE)</h3>
-          <p>At <b>Tencent Hunyuan</b>, I worked on MoE pretraining for video generation across roughly <b>1,000 accelerators</b>. I also contributed to HunyuanVideo 1.5, an <b>8.3B-parameter</b> video diffusion transformer.</p>
-          <div class="links">
-            <a href="https://arxiv.org/abs/2511.18870">HunyuanVideo 1.5 Technical Report <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article>
-          <img src="assets/home/attention.svg" width="360" height="138" alt="SANA-Video 2.0 uses three linear attention layers for every softmax attention layer.">
-          <h3>Hybrid Linear Attention</h3>
-          <p>We pretrained <b>SANA-Video 2.0</b> with gated linear attention in 75% of its layers. For one-minute 720p clips, the transformer’s forward pass ran 3.2× faster than a matched softmax baseline.</p>
-          <div class="links">
-            <a href="https://nvlabs.github.io/Sana/Video2/">SANA-Video 2.0 <span aria-hidden="true">↗</span></a>
-            <a href="https://arxiv.org/abs/2607.21553">Paper</a>
-            <a href="https://github.com/NVlabs/Sana">Code</a>
-          </div>
-        </article>
-      </div>
+      <ul class="pretraining-list">
+        <li id="gen-x">
+          <b>Gen-X (200B)</b>
+          <span>Architecture, data mix, training infrastructure · ~1K accelerators</span>
+        </li>
+        <li>
+          <b>Tencent Hunyuan</b>
+          <span>MoE pretraining · ~1K accelerators · <a href="https://arxiv.org/abs/2511.18870" aria-label="HunyuanVideo 1.5 Technical Report (8.3B)">HunyuanVideo 1.5 (8.3B) ↗</a></span>
+        </li>
+        <li>
+          <b>SANA-Video 2.0</b>
+          <span>Hybrid linear attention · <a href="https://nvlabs.github.io/Sana/Video2/">Project</a> · <a href="https://arxiv.org/abs/2607.21553">Paper</a> · <a href="https://github.com/NVlabs/Sana">Code</a></span>
+        </li>
+      </ul>
     </section>
 
     <section id="benchmarks">
