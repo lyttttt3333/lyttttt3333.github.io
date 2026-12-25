@@ -49,25 +49,46 @@
 
     <section id="pretraining">
       <h2 id="training">Multimodal Pretraining</h2>
-      <ul class="pretraining-list">
-        <li id="gen-x">
-          <b>Gen-X (200B)</b>
-          <span>Architecture, data mix, training infrastructure · ~1K accelerators</span>
-        </li>
-        <li>
-          <b>Tencent Hunyuan</b>
-          <span>MoE pretraining · ~1K accelerators · <a href="https://arxiv.org/abs/2511.18870" aria-label="HunyuanVideo 1.5 Technical Report (8.3B)">HunyuanVideo 1.5 (8.3B) ↗</a></span>
-        </li>
-        <li>
-          <b>SANA-Video 2.0</b>
-          <span>Hybrid linear attention · <a href="https://nvlabs.github.io/Sana/Video2/">Project</a> · <a href="https://arxiv.org/abs/2607.21553">Paper</a> · <a href="https://github.com/NVlabs/Sana">Code</a></span>
-        </li>
-      </ul>
+      <article class="project" id="gen-x">
+        <div>
+          <h3>Gen-X <span>200B parameters</span></h3>
+          <div class="role">~1K accelerators</div>
+        </div>
+        <div>
+          <p>I helped design the model architecture and build the infrastructure for distributed pretraining. I also tuned the data mix by adjusting how often we sampled from each source.</p>
+        </div>
+      </article>
+      <article class="project">
+        <div>
+          <h3>Tencent Hunyuan <span>MoE pretraining</span></h3>
+          <div class="role">~1K accelerators</div>
+        </div>
+        <div>
+          <p>I worked on mixture-of-experts pretraining for video generation. I also contributed to HunyuanVideo 1.5, an 8.3B-parameter video diffusion transformer.</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2511.18870">HunyuanVideo 1.5 Technical Report <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="project">
+        <div>
+          <h3>SANA-Video 2.0</h3>
+          <div class="role">Hybrid linear attention</div>
+        </div>
+        <div>
+          <p>We pretrained SANA-Video 2.0 with three gated linear attention layers for every softmax layer to reduce the cost of processing long videos.</p>
+          <div class="links">
+            <a href="https://nvlabs.github.io/Sana/Video2/">Project <span aria-hidden="true">↗</span></a>
+            <a href="https://arxiv.org/abs/2607.21553">Paper</a>
+            <a href="https://github.com/NVlabs/Sana">Code</a>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section id="benchmarks">
       <h2>Benchmark Contributions</h2>
-      <article class="benchmark">
+      <article class="project">
         <div>
           <h3>RSI-Bench <span>by Scale AI</span></h3>
           <div class="role">Task author</div>
@@ -80,7 +101,7 @@
           </div>
         </div>
       </article>
-      <article class="benchmark" id="openphysics">
+      <article class="project" id="openphysics">
         <div>
           <h3>OpenPhysics-Bench</h3>
           <div class="role">Core team</div>
@@ -98,6 +119,16 @@
 
     <section class="papers" id="papers">
       <h2 id="agents">Research Papers</h2>
+      <article id="sol-rl">
+        <h3><a href="https://arxiv.org/abs/2604.06916">FP4 Explore, BF16 Train: Diffusion Reinforcement Learning via Efficient Rollout Scaling</a></h3>
+        <p class="authors"><b>Yitong Li*</b>, Junsong Chen*, Shuchen Xue*, Pengcuo Zeren, Siyuan Fu, Dinghao Yang, Yangyang Tang, Junjie Bai, Ping Luo, Song Han, Enze Xie</p>
+        <div class="links">
+          <span class="venue">arXiv 2604.06916, 2026</span>
+          <a href="https://arxiv.org/abs/2604.06916">Paper</a>
+          <a href="https://nvlabs.github.io/Sana/Sol-RL/">Sol-RL project</a>
+          <a href="https://github.com/NVlabs/Sana">Code</a>
+        </div>
+      </article>
       <article id="sol-pi">
         <h3><a href="https://arxiv.org/abs/2609.20519">SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness</a></h3>
         <p class="authors">Haozhe Liu*, Tian Ye*, Sensen Gao<sup>†</sup>, Qihang Cao<sup>†</sup>, <b>Yitong Li<sup>†</sup></b>, Mingchen Zhuge, Duomin Wang, Ruihua Zhang, Ping Luo, Jiawang Bian, Lei Zhu, Ligeng Zhu, Enze Xie, Song Han</p>
@@ -127,16 +158,6 @@
           <a href="https://arxiv.org/abs/2606.23743">Paper</a>
           <a href="https://nvlabs.github.io/Sana/Sol-Engine/">Project</a>
           <a href="https://github.com/NVlabs/Sana/tree/sol-engine">Code</a>
-        </div>
-      </article>
-      <article id="sol-rl">
-        <h3><a href="https://arxiv.org/abs/2604.06916">FP4 Explore, BF16 Train: Diffusion Reinforcement Learning via Efficient Rollout Scaling</a></h3>
-        <p class="authors"><b>Yitong Li*</b>, Junsong Chen*, Shuchen Xue*, Pengcuo Zeren, Siyuan Fu, Dinghao Yang, Yangyang Tang, Junjie Bai, Ping Luo, Song Han, Enze Xie</p>
-        <div class="links">
-          <span class="venue">arXiv 2604.06916, 2026</span>
-          <a href="https://arxiv.org/abs/2604.06916">Paper</a>
-          <a href="https://nvlabs.github.io/Sana/Sol-RL/">Sol-RL project</a>
-          <a href="https://github.com/NVlabs/Sana">Code</a>
         </div>
       </article>
       <article id="sol-h3">
